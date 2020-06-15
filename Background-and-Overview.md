@@ -1,1 +1,3 @@
 # Background and Overview
+
+Because of COVID-19 related quarantines throughout the world, gyms are closed and people have had to rely on workouts at home to stay fit.  Shreddr’s goal is to provide workout options to people with limited exercise equipment.  It will maintain a database of exercises that users can use to generate workouts based on their fitness goals and the equipment that they have available.  Users will also be able to keep track of their progress, such as bodyweight and lifts.
